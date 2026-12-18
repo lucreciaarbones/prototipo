@@ -84,7 +84,7 @@ body {
   min-height: max(600px, calc(100vh - 90px));     /* el fondo ocupa toda la pantalla */
   padding: 24px 0 56px;
   background:
-    url("suaves.jpeg") center / cover no-repeat,          /* foto de fondo: se adapta a cualquier pantalla */
+    url("suaves.of.jpeg") center / cover no-repeat,          /* foto de fondo: se adapta a cualquier pantalla */
     linear-gradient(135deg, #F7ECEF 0%, #EBD3DA 100%);        /* si la foto no carga, queda este degradé */
 }
 
@@ -182,7 +182,7 @@ body {
   align-items: center;
   padding: 88px var(--lateral);
   background:
-    url("suaves.jpeg") center / cover no-repeat,   /* fondo minimalista: se adapta a cualquier pantalla */
+    url("suaves.of.jpeg") center / cover no-repeat,   /* fondo minimalista: se adapta a cualquier pantalla */
     var(--tinta);
   min-height: 74vh;
   scroll-margin-top: 70px;                                      /* para que el menú fijo no tape el título */
